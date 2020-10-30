@@ -1,15 +1,19 @@
-# TERMS AND CONDITIONS OF “UNPACK AND WIN CONTEST”
+## TERMS AND CONDITIONS OF “UNPACK AND WIN CONTEST”
 
-## 1.  AIM OF THE CONTEST :-
+### 1.  AIM OF THE CONTEST :-
 The “ Unpack and Win Contest” is a concept developed by DoWell Research.The entire event is focused on video making of unpacking a product, demonstration of the first use of the product, and how to deal with the disposal or reusing of the package. The content of the video can be related to any specific product.
 
 2.  DETAILS OF THE CONTEST
 
 Location:  Online Platform (Mega drive)
+
 Duration: 
+
 Contact: DoWell Team Organizer
+
 Email: netalpareek@dowellresearch.in
-PARTICIPATION RULES OF CONTEST :-
+
+### PARTICIPATION RULES OF CONTEST :-
 
 3. ELIGIBILITY CRITERIA:
 
