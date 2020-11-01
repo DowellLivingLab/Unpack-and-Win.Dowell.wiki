@@ -2,6 +2,6 @@
 
 **Duration**:
 
-**Contact**: DoWell Team Organizer
+**Contact** : DoWell Team Organizer
 
-**Email**: netalpareek@dowellresearch.in
+**Email*   *: netalpareek@dowellresearch.in
