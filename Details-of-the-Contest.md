@@ -1,1 +1,7 @@
-v
+**Location**: Online Platform (Mega drive)
+
+**Duration**:
+
+**Contact**: DoWell Team Organizer
+
+**Email**: netalpareek@dowellresearch.in
