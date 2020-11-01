@@ -1,43 +1,4 @@
-### 1.  AIM OF THE CONTEST :-
-The “ Unpack and Win Contest” is a concept developed by DoWell Research.The entire event is focused on video making of unpacking a product, demonstration of the first use of the product, and how to deal with the disposal or reusing of the package. The content of the video can be related to any specific product.
-
-### 2.  DETAILS OF THE CONTEST
-
-Location:  Online Platform (Mega drive)
-
-Duration: 
-
-Contact: DoWell Team Organizer
-
-Email: netalpareek@dowellresearch.in
-
-### PARTICIPATION RULES OF CONTEST :-
-
-### 3. ELIGIBILITY CRITERIA:
-
-This contest is open to  individuals above the age of 16 years.
-Participation in the contest constitutes Participant’s full and unconditional agreement to and acceptance of these Terms and Conditions (“Terms”).
-The term “you” refers to  the “Participant”.
-Employees of Sponsor and its respective parent companies, affiliates, subsidiaries, advertising, promotion, fulfillment or other coordinating agencies, individuals providing services to Sponsor through an outsourcer or temporary employment agency during the contest period, and their respective immediate family members and persons living in their same household, are not eligible to participate in the competition.
-
-
-### Your Participation:
-
-i. You can participate as an individual only.
-
-ii. Teams are not allowed. Sponsor is not responsible for, and will not assist in resolving, any disputes between the participants.
-
-iii.To participate, you must make a video of the following three steps as mentioned earlier either as a single video or split of three videos with a maximum duration of 30 mins each.
-
-iii.You must make your own  arrangements of product and equipment and cover all associated costs and expenses.
-
-iv.You, as a Participant will be required to do the following:
-
-The challenge is to build a creative and innovative content video using a product and utilization of its packaging.
-All participants (individual digital identity)will receive an individual code using which you will be able to upload the video(s).
-Incomplete Entries may be disqualified.
-
-### 4. REGISTRATION RULES TO THE CONTEST
+### REGISTRATION RULES TO THE CONTEST
 
 There is specific registration needed for participation, anyone can upload video along with their social media profile
 
@@ -50,7 +11,7 @@ Participants guarantee that the social media information provided upon registrat
 Applications will be screened as per the criteria.
 
 
-### 5. JUDGMENT RULES FOR THE CONTEST
+### JUDGMENT RULES FOR THE CONTEST
 
 A panel of 4 to 5 people with relevant expertise will be responsible for judging Entries.
 Participant’s contribution will be judged on the basis of their participation and quality of innovation and creativity.
@@ -120,7 +81,7 @@ General: The Contest is subjected to federal, state, and local laws and regulati
 
 Sponsor reserves the right, in its sole discretion, to cancel, modify or suspend the Contest in whole or in part, in the event of fraud, technical or other difficulties or if the integrity of the Contest is compromised, without liability to the Participants. 
 
-### 6. REWARD FOR THE CONTEST :-
+### REWARD FOR THE CONTEST :-
 
 The prize for the winning participants will be USD 25.
 
@@ -128,7 +89,7 @@ All the participants will be provided with points for participation and it will 
 
 The prizes and awards to be awarded are as follows: The Participants whose Entries are awarded the top ten (10) highest scores by the judges will receive a material prize to be disclosed on the day of the event The odds of winning depend on the total number of eligible Entries received. No cash or other substitution of prizes is permitted, except at the sole option of Sponsors for a prize of equal or greater value. Sponsors will not replace any lost or stolen prizes. Winners are solely responsible for any and all federal, state, provincial and local taxes, if any, that apply to prizes.
 
-### 7. INTELLECTUAL PROPERTY RIGHTS
+### INTELLECTUAL PROPERTY RIGHTS
 
 Intellectual property rights, guarantees, release of responsibility and assignment of intellectual and moral rights, by participating in the contest and accepting the Terms and Conditions, each Participant hereby:
 
@@ -142,7 +103,7 @@ Agrees to indemnify Dowell (its representatives, employees, assignees) and to ho
 
 Intellectual Property Rights shall include,without limitation,any ideas,concepts, know-how, data processing techniques, copyrights, patents, designs, inventions, trade secrets, software, source code and documentation, notes, memorandum and any other intellectual property rights attaching to Dowell and Dowell Content created, invented and/or developed by you and/or alongside other Participants pursuant to participation in Dowell contest.
 
-### 8. CODE OF CONDUCT
+### CODE OF CONDUCT
 
 By participating in any Dowell event,you agree to abide by the following code of conduct.
 
@@ -164,7 +125,7 @@ Participants must  treat all other participants with the utmost respect. All the
 Participants must treat our sponsors, organizers, and judges with the utmost respect.
 Failure to comply with the above-stated Rules and Code of Conduct may result in the participating individual’s disqualification.
 
-### 9. MISCELLANEOUS
+### MISCELLANEOUS
 
 Dowell may contact any of the participants at any point in time for more information and to discuss potential forms of collaboration.
 
@@ -175,7 +136,7 @@ These terms cannot be modified or changed except with the written agreement of D
 All terms and rules are subject to change at Dowell, event coordinators’ or judges’ discretion. Participants will be informed of such changes if deemed necessary.
 Subject to the rights, these terms and conditions and its interpretation and operation are governed solely by Singapore Law. That those in the Singapore or Foreign  Country, agree to submit to the exclusive jurisdiction of the Singapore tribunals and courts.
 
-### 10. DISCLAIMER:
+### DISCLAIMER:
 
 IN NO EVENT WILL SPONSOR BE LIABLE TO YOU FOR ANY DIRECT, SPECIAL, INCIDENTAL, EXEMPLARY, PUNITIVE OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF USE, DATA, BUSINESS OR PROFITS) ARISING OUT OF OR IN CONNECTION WITH YOUR PARTICIPATION IN THE CONTEST, WHETHER SUCH LIABILITY ARISES FROM ANY CLAIM BASED UPON CONTRACT, WARRANTY, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR OTHERWISE, AND WHETHER OR NOT SPONSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSS OR DAMAGE.
 
