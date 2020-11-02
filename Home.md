@@ -3,6 +3,3 @@ The “ **Unpack and Win Contest**” is a concept developed by DoWell Research.
 ![Copy of Copy of Living lab (1)](https://github.com/DowellLivingLab/startbootstrap-clean-blog-jekyll/blob/gh-pages/test.jpg?raw=true)
 
 
-
-
-![Copy of Copy of Living lab (1)](https://github.com/DowellLivingLab/Score-Card/blob/main/unpack.png?raw=true)
