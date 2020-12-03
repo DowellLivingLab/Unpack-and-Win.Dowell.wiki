@@ -89,6 +89,8 @@ All the participants will be provided with points for participation and it will 
 
 The prizes and awards to be awarded are as follows: The Participants whose Entries are awarded the top ten (10) highest scores by the judges will receive a material prize to be disclosed on the day of the event The odds of winning depend on the total number of eligible Entries received. No cash or other substitution of prizes is permitted, except at the sole option of Sponsors for a prize of equal or greater value. Sponsors will not replace any lost or stolen prizes. Winners are solely responsible for any and all federal, state, provincial and local taxes, if any, that apply to prizes.
 
+"Winnings” are awards (either in the form of cash, Tokens or promotional gifts) given to a participant for winning or/and performing well in a particular Contest.
+
 ### INTELLECTUAL PROPERTY RIGHTS
 
 Intellectual property rights, guarantees, release of responsibility and assignment of intellectual and moral rights, by participating in the contest and accepting the Terms and Conditions, each Participant hereby:
